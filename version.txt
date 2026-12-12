@@ -1,3 +1,4 @@
-5.0
-versionCode 19
-MD5 ee904c7157ec0eeeded93dc3672f9a03
+6.0
+versionCode 20
+MD5 cb7771d72ef65f5ae89d896ea73cce10
+engine: LocalAdb + am stack resize
